@@ -1,124 +1,124 @@
 {
-  "generated_at": "2026-12-07T07:07:19",
+  "generated_at": "2026-12-07T20:58:58",
   "zones": [
     {
       "id": "south_end",
       "name": "South End",
       "lat": 47.56351,
       "lon": -122.07801,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 2.9,
-      "wind_dir_deg": 169,
-      "gust_mph": 15.7,
-      "effective_wind_mph": 1.7,
-      "chop_score": 97,
+      "time": "2026-12-07T20:00",
+      "wind_mph": 4.2,
+      "wind_dir_deg": 107,
+      "gust_mph": 12.5,
+      "effective_wind_mph": 2.9,
+      "chop_score": 95,
       "chop_label": "Glass",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 169,
-          "gust_mph": 15.7,
-          "effective_wind_mph": 1.7,
-          "chop_score": 97,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T08:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 79,
-          "gust_mph": 15.0,
-          "effective_wind_mph": 2.0,
+          "time": "2026-12-07T20:00",
+          "wind_mph": 4.2,
+          "wind_dir_deg": 107,
+          "gust_mph": 12.5,
+          "effective_wind_mph": 2.9,
           "chop_score": 95,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 156,
-          "gust_mph": 19.0,
-          "effective_wind_mph": 1.9,
+          "time": "2026-12-07T21:00",
+          "wind_mph": 3.2,
+          "wind_dir_deg": 120,
+          "gust_mph": 18.3,
+          "effective_wind_mph": 2.0,
           "chop_score": 96,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T10:00",
-          "wind_mph": 6.7,
-          "wind_dir_deg": 190,
-          "gust_mph": 23.7,
-          "effective_wind_mph": 3.9,
-          "chop_score": 95,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 7.9,
-          "wind_dir_deg": 190,
-          "gust_mph": 25.1,
-          "effective_wind_mph": 4.6,
+          "time": "2026-12-07T22:00",
+          "wind_mph": 4.7,
+          "wind_dir_deg": 157,
+          "gust_mph": 25.5,
+          "effective_wind_mph": 3.0,
           "chop_score": 94,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 8.4,
-          "wind_dir_deg": 206,
-          "gust_mph": 26.4,
-          "effective_wind_mph": 5.4,
+          "time": "2026-12-07T23:00",
+          "wind_mph": 5.1,
+          "wind_dir_deg": 210,
+          "gust_mph": 27.5,
+          "effective_wind_mph": 3.3,
           "chop_score": 91,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T13:00",
-          "wind_mph": 8.3,
-          "wind_dir_deg": 198,
-          "gust_mph": 27.5,
-          "effective_wind_mph": 4.8,
-          "chop_score": 94,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 8.1,
-          "wind_dir_deg": 196,
-          "gust_mph": 25.9,
-          "effective_wind_mph": 4.7,
-          "chop_score": 94,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T15:00",
-          "wind_mph": 6.7,
-          "wind_dir_deg": 184,
-          "gust_mph": 25.3,
-          "effective_wind_mph": 3.9,
-          "chop_score": 94,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 169,
-          "gust_mph": 24.2,
-          "effective_wind_mph": 1.7,
+          "time": "2026-12-08T00:00",
+          "wind_mph": 4.8,
+          "wind_dir_deg": 187,
+          "gust_mph": 23.9,
+          "effective_wind_mph": 2.8,
           "chop_score": 95,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T17:00",
-          "wind_mph": 1.3,
-          "wind_dir_deg": 75,
-          "gust_mph": 23.3,
-          "effective_wind_mph": 0.9,
-          "chop_score": 93,
+          "time": "2026-12-08T01:00",
+          "wind_mph": 3.5,
+          "wind_dir_deg": 183,
+          "gust_mph": 26.8,
+          "effective_wind_mph": 2.0,
+          "chop_score": 94,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 70,
-          "gust_mph": 24.4,
-          "effective_wind_mph": 2.0,
+          "time": "2026-12-08T02:00",
+          "wind_mph": 10.3,
+          "wind_dir_deg": 207,
+          "gust_mph": 32.0,
+          "effective_wind_mph": 6.6,
+          "chop_score": 89,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T03:00",
+          "wind_mph": 12.8,
+          "wind_dir_deg": 208,
+          "gust_mph": 35.6,
+          "effective_wind_mph": 8.2,
+          "chop_score": 87,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T04:00",
+          "wind_mph": 14.6,
+          "wind_dir_deg": 205,
+          "gust_mph": 39.8,
+          "effective_wind_mph": 9.3,
+          "chop_score": 86,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T05:00",
+          "wind_mph": 13.0,
+          "wind_dir_deg": 207,
+          "gust_mph": 36.2,
+          "effective_wind_mph": 8.3,
+          "chop_score": 87,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T06:00",
+          "wind_mph": 13.5,
+          "wind_dir_deg": 196,
+          "gust_mph": 35.1,
+          "effective_wind_mph": 7.8,
+          "chop_score": 92,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T07:00",
+          "wind_mph": 14.1,
+          "wind_dir_deg": 201,
+          "gust_mph": 34.7,
+          "effective_wind_mph": 8.2,
           "chop_score": 92,
           "chop_label": "Glass"
         }
@@ -129,121 +129,121 @@
       "name": "South Central",
       "lat": 47.57988,
       "lon": -122.07903,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 3.2,
-      "wind_dir_deg": 108,
-      "gust_mph": 12.3,
-      "effective_wind_mph": 2.4,
-      "chop_score": 85,
+      "time": "2026-12-07T20:00",
+      "wind_mph": 4.7,
+      "wind_dir_deg": 133,
+      "gust_mph": 12.5,
+      "effective_wind_mph": 3.3,
+      "chop_score": 92,
       "chop_label": "Glass",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 3.2,
-          "wind_dir_deg": 108,
-          "gust_mph": 12.3,
-          "effective_wind_mph": 2.4,
-          "chop_score": 85,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T08:00",
-          "wind_mph": 4.3,
-          "wind_dir_deg": 81,
-          "gust_mph": 4.3,
+          "time": "2026-12-07T20:00",
+          "wind_mph": 4.7,
+          "wind_dir_deg": 133,
+          "gust_mph": 12.5,
           "effective_wind_mph": 3.3,
           "chop_score": 92,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 3.1,
-          "wind_dir_deg": 96,
-          "gust_mph": 15.4,
-          "effective_wind_mph": 2.4,
-          "chop_score": 82,
+          "time": "2026-12-07T21:00",
+          "wind_mph": 4.2,
+          "wind_dir_deg": 146,
+          "gust_mph": 19.5,
+          "effective_wind_mph": 2.9,
+          "chop_score": 89,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T10:00",
+          "time": "2026-12-07T22:00",
+          "wind_mph": 5.9,
+          "wind_dir_deg": 158,
+          "gust_mph": 25.5,
+          "effective_wind_mph": 4.8,
+          "chop_score": 38,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T23:00",
+          "wind_mph": 2.2,
+          "wind_dir_deg": 159,
+          "gust_mph": 27.5,
+          "effective_wind_mph": 1.8,
+          "chop_score": 41,
+          "chop_label": "Choppy"
+        },
+        {
+          "time": "2026-12-08T00:00",
+          "wind_mph": 5.3,
+          "wind_dir_deg": 187,
+          "gust_mph": 23.7,
+          "effective_wind_mph": 4.3,
+          "chop_score": 43,
+          "chop_label": "Choppy"
+        },
+        {
+          "time": "2026-12-08T01:00",
           "wind_mph": 4.0,
-          "wind_dir_deg": 181,
-          "gust_mph": 21.9,
-          "effective_wind_mph": 3.3,
-          "chop_score": 49,
-          "chop_label": "Choppy"
-        },
-        {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 6.9,
-          "wind_dir_deg": 185,
-          "gust_mph": 25.3,
-          "effective_wind_mph": 5.7,
-          "chop_score": 37,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 8.2,
-          "wind_dir_deg": 207,
-          "gust_mph": 26.2,
-          "effective_wind_mph": 5.7,
-          "chop_score": 84,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T13:00",
-          "wind_mph": 7.8,
-          "wind_dir_deg": 198,
-          "gust_mph": 26.8,
-          "effective_wind_mph": 6.4,
-          "chop_score": 32,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 7.8,
-          "wind_dir_deg": 196,
-          "gust_mph": 26.2,
-          "effective_wind_mph": 6.4,
-          "chop_score": 33,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T15:00",
-          "wind_mph": 7.0,
-          "wind_dir_deg": 181,
-          "gust_mph": 25.3,
-          "effective_wind_mph": 5.7,
-          "chop_score": 37,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 3.4,
-          "wind_dir_deg": 169,
-          "gust_mph": 22.8,
-          "effective_wind_mph": 2.8,
-          "chop_score": 48,
-          "chop_label": "Choppy"
-        },
-        {
-          "time": "2026-12-07T17:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 142,
-          "gust_mph": 22.6,
-          "effective_wind_mph": 2.0,
-          "chop_score": 88,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 4.5,
-          "wind_dir_deg": 108,
-          "gust_mph": 22.4,
-          "effective_wind_mph": 3.4,
-          "chop_score": 74,
+          "wind_dir_deg": 94,
+          "gust_mph": 23.5,
+          "effective_wind_mph": 3.0,
+          "chop_score": 73,
           "chop_label": "Rideable"
+        },
+        {
+          "time": "2026-12-08T02:00",
+          "wind_mph": 2.2,
+          "wind_dir_deg": 202,
+          "gust_mph": 30.0,
+          "effective_wind_mph": 1.8,
+          "chop_score": 36,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T03:00",
+          "wind_mph": 11.7,
+          "wind_dir_deg": 205,
+          "gust_mph": 35.8,
+          "effective_wind_mph": 8.2,
+          "chop_score": 78,
+          "chop_label": "Rideable"
+        },
+        {
+          "time": "2026-12-08T04:00",
+          "wind_mph": 12.2,
+          "wind_dir_deg": 206,
+          "gust_mph": 38.3,
+          "effective_wind_mph": 8.5,
+          "chop_score": 77,
+          "chop_label": "Rideable"
+        },
+        {
+          "time": "2026-12-08T05:00",
+          "wind_mph": 13.2,
+          "wind_dir_deg": 206,
+          "gust_mph": 36.2,
+          "effective_wind_mph": 9.2,
+          "chop_score": 78,
+          "chop_label": "Rideable"
+        },
+        {
+          "time": "2026-12-08T06:00",
+          "wind_mph": 13.8,
+          "wind_dir_deg": 197,
+          "gust_mph": 35.6,
+          "effective_wind_mph": 11.3,
+          "chop_score": 4,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T07:00",
+          "wind_mph": 15.2,
+          "wind_dir_deg": 202,
+          "gust_mph": 36.5,
+          "effective_wind_mph": 12.5,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
         }
       ]
     },
@@ -252,121 +252,121 @@
       "name": "The Cove",
       "lat": 47.5775,
       "lon": -122.10888,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 1.4,
-      "wind_dir_deg": 203,
-      "gust_mph": 17.2,
-      "effective_wind_mph": 0.7,
-      "chop_score": 97,
-      "chop_label": "Glass",
+      "time": "2026-12-07T20:00",
+      "wind_mph": 4.2,
+      "wind_dir_deg": 180,
+      "gust_mph": 22.8,
+      "effective_wind_mph": 4.2,
+      "chop_score": 15,
+      "chop_label": "Too Rough",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 1.4,
-          "wind_dir_deg": 203,
-          "gust_mph": 17.2,
-          "effective_wind_mph": 0.7,
-          "chop_score": 97,
+          "time": "2026-12-07T20:00",
+          "wind_mph": 4.2,
+          "wind_dir_deg": 180,
+          "gust_mph": 22.8,
+          "effective_wind_mph": 4.2,
+          "chop_score": 15,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T21:00",
+          "wind_mph": 4.2,
+          "wind_dir_deg": 190,
+          "gust_mph": 23.3,
+          "effective_wind_mph": 4.2,
+          "chop_score": 13,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T22:00",
+          "wind_mph": 4.3,
+          "wind_dir_deg": 186,
+          "gust_mph": 28.4,
+          "effective_wind_mph": 4.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T23:00",
+          "wind_mph": 6.5,
+          "wind_dir_deg": 198,
+          "gust_mph": 30.4,
+          "effective_wind_mph": 6.5,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T00:00",
+          "wind_mph": 9.3,
+          "wind_dir_deg": 200,
+          "gust_mph": 27.7,
+          "effective_wind_mph": 9.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T01:00",
+          "wind_mph": 2.9,
+          "wind_dir_deg": 187,
+          "gust_mph": 30.0,
+          "effective_wind_mph": 2.9,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T02:00",
+          "wind_mph": 9.0,
+          "wind_dir_deg": 207,
+          "gust_mph": 32.9,
+          "effective_wind_mph": 4.7,
+          "chop_score": 93,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T08:00",
-          "wind_mph": 2.2,
-          "wind_dir_deg": 30,
-          "gust_mph": 16.6,
-          "effective_wind_mph": 2.2,
-          "chop_score": 61,
-          "chop_label": "Rideable"
+          "time": "2026-12-08T03:00",
+          "wind_mph": 13.3,
+          "wind_dir_deg": 199,
+          "gust_mph": 36.2,
+          "effective_wind_mph": 13.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 0.5,
-          "wind_dir_deg": 48,
-          "gust_mph": 19.5,
-          "effective_wind_mph": 0.5,
-          "chop_score": 60,
-          "chop_label": "Rideable"
+          "time": "2026-12-08T04:00",
+          "wind_mph": 14.4,
+          "wind_dir_deg": 208,
+          "gust_mph": 38.7,
+          "effective_wind_mph": 7.5,
+          "chop_score": 92,
+          "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T10:00",
-          "wind_mph": 5.4,
+          "time": "2026-12-08T05:00",
+          "wind_mph": 13.6,
           "wind_dir_deg": 206,
-          "gust_mph": 24.6,
-          "effective_wind_mph": 2.8,
-          "chop_score": 95,
+          "gust_mph": 37.1,
+          "effective_wind_mph": 7.1,
+          "chop_score": 92,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 8.9,
-          "wind_dir_deg": 196,
-          "gust_mph": 27.5,
-          "effective_wind_mph": 8.9,
+          "time": "2026-12-08T06:00",
+          "wind_mph": 14.2,
+          "wind_dir_deg": 201,
+          "gust_mph": 36.9,
+          "effective_wind_mph": 14.2,
           "chop_score": 0,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 9.8,
-          "wind_dir_deg": 212,
-          "gust_mph": 27.5,
-          "effective_wind_mph": 5.1,
-          "chop_score": 94,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T13:00",
-          "wind_mph": 10.8,
-          "wind_dir_deg": 206,
-          "gust_mph": 28.2,
-          "effective_wind_mph": 5.6,
-          "chop_score": 94,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 9.7,
+          "time": "2026-12-08T07:00",
+          "wind_mph": 14.8,
           "wind_dir_deg": 203,
-          "gust_mph": 27.5,
-          "effective_wind_mph": 5.0,
-          "chop_score": 94,
+          "gust_mph": 35.6,
+          "effective_wind_mph": 7.7,
+          "chop_score": 92,
           "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T15:00",
-          "wind_mph": 8.5,
-          "wind_dir_deg": 191,
-          "gust_mph": 27.5,
-          "effective_wind_mph": 8.5,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 7.3,
-          "wind_dir_deg": 196,
-          "gust_mph": 25.7,
-          "effective_wind_mph": 7.3,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T17:00",
-          "wind_mph": 5.0,
-          "wind_dir_deg": 191,
-          "gust_mph": 26.2,
-          "effective_wind_mph": 5.0,
-          "chop_score": 1,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 2.4,
-          "wind_dir_deg": 143,
-          "gust_mph": 25.9,
-          "effective_wind_mph": 2.0,
-          "chop_score": 72,
-          "chop_label": "Rideable"
         }
       ]
     },
@@ -375,121 +375,121 @@
       "name": "Mid-Lake East",
       "lat": 47.60488,
       "lon": -122.08077,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 3.5,
-      "wind_dir_deg": 125,
-      "gust_mph": 10.3,
-      "effective_wind_mph": 2.7,
-      "chop_score": 96,
+      "time": "2026-12-07T20:00",
+      "wind_mph": 5.0,
+      "wind_dir_deg": 152,
+      "gust_mph": 19.9,
+      "effective_wind_mph": 3.8,
+      "chop_score": 93,
       "chop_label": "Glass",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 3.5,
-          "wind_dir_deg": 125,
-          "gust_mph": 10.3,
-          "effective_wind_mph": 2.7,
-          "chop_score": 96,
+          "time": "2026-12-07T20:00",
+          "wind_mph": 5.0,
+          "wind_dir_deg": 152,
+          "gust_mph": 19.9,
+          "effective_wind_mph": 3.8,
+          "chop_score": 93,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T08:00",
+          "time": "2026-12-07T21:00",
+          "wind_mph": 4.7,
+          "wind_dir_deg": 167,
+          "gust_mph": 20.4,
+          "effective_wind_mph": 4.7,
+          "chop_score": 20,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T22:00",
+          "wind_mph": 6.1,
+          "wind_dir_deg": 175,
+          "gust_mph": 24.8,
+          "effective_wind_mph": 6.1,
+          "chop_score": 1,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T23:00",
+          "wind_mph": 3.6,
+          "wind_dir_deg": 154,
+          "gust_mph": 27.5,
+          "effective_wind_mph": 2.7,
+          "chop_score": 91,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T00:00",
+          "wind_mph": 8.5,
+          "wind_dir_deg": 200,
+          "gust_mph": 25.1,
+          "effective_wind_mph": 8.5,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T01:00",
           "wind_mph": 3.9,
-          "wind_dir_deg": 106,
-          "gust_mph": 4.5,
+          "wind_dir_deg": 98,
+          "gust_mph": 20.1,
           "effective_wind_mph": 2.7,
-          "chop_score": 99,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 126,
-          "gust_mph": 12.8,
-          "effective_wind_mph": 2.2,
           "chop_score": 95,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T10:00",
-          "wind_mph": 2.7,
-          "wind_dir_deg": 169,
-          "gust_mph": 19.7,
-          "effective_wind_mph": 2.7,
-          "chop_score": 30,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 5.3,
-          "wind_dir_deg": 187,
-          "gust_mph": 23.9,
-          "effective_wind_mph": 5.3,
-          "chop_score": 7,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 7.6,
-          "wind_dir_deg": 212,
-          "gust_mph": 25.5,
-          "effective_wind_mph": 7.6,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T13:00",
-          "wind_mph": 7.6,
-          "wind_dir_deg": 199,
-          "gust_mph": 26.4,
-          "effective_wind_mph": 7.6,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 7.5,
-          "wind_dir_deg": 201,
-          "gust_mph": 25.9,
-          "effective_wind_mph": 7.5,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T15:00",
-          "wind_mph": 6.2,
-          "wind_dir_deg": 184,
-          "gust_mph": 24.4,
-          "effective_wind_mph": 6.2,
-          "chop_score": 2,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 4.4,
-          "wind_dir_deg": 179,
-          "gust_mph": 21.3,
-          "effective_wind_mph": 4.4,
-          "chop_score": 18,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T17:00",
-          "wind_mph": 5.0,
-          "wind_dir_deg": 177,
-          "gust_mph": 22.6,
-          "effective_wind_mph": 5.0,
-          "chop_score": 12,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 5.0,
-          "wind_dir_deg": 144,
-          "gust_mph": 21.0,
-          "effective_wind_mph": 3.8,
-          "chop_score": 93,
+          "time": "2026-12-08T02:00",
+          "wind_mph": 1.1,
+          "wind_dir_deg": 38,
+          "gust_mph": 28.2,
+          "effective_wind_mph": 0.8,
+          "chop_score": 91,
           "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T03:00",
+          "wind_mph": 8.4,
+          "wind_dir_deg": 204,
+          "gust_mph": 34.2,
+          "effective_wind_mph": 8.4,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T04:00",
+          "wind_mph": 10.3,
+          "wind_dir_deg": 211,
+          "gust_mph": 36.0,
+          "effective_wind_mph": 10.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T05:00",
+          "wind_mph": 11.9,
+          "wind_dir_deg": 209,
+          "gust_mph": 34.7,
+          "effective_wind_mph": 11.9,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T06:00",
+          "wind_mph": 11.9,
+          "wind_dir_deg": 203,
+          "gust_mph": 34.7,
+          "effective_wind_mph": 11.9,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T07:00",
+          "wind_mph": 14.3,
+          "wind_dir_deg": 206,
+          "gust_mph": 36.9,
+          "effective_wind_mph": 14.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
         }
       ]
     },
@@ -498,121 +498,121 @@
       "name": "North West",
       "lat": 47.61061,
       "lon": -122.10565,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 0.7,
-      "wind_dir_deg": 3,
-      "gust_mph": 13.9,
-      "effective_wind_mph": 0.6,
-      "chop_score": 96,
-      "chop_label": "Glass",
+      "time": "2026-12-07T20:00",
+      "wind_mph": 3.7,
+      "wind_dir_deg": 190,
+      "gust_mph": 21.0,
+      "effective_wind_mph": 3.7,
+      "chop_score": 22,
+      "chop_label": "Too Rough",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 0.7,
-          "wind_dir_deg": 3,
-          "gust_mph": 13.9,
-          "effective_wind_mph": 0.6,
-          "chop_score": 96,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T08:00",
-          "wind_mph": 3.0,
-          "wind_dir_deg": 33,
-          "gust_mph": 13.4,
-          "effective_wind_mph": 3.0,
-          "chop_score": 91,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 2.5,
-          "wind_dir_deg": 30,
-          "gust_mph": 16.6,
-          "effective_wind_mph": 2.5,
-          "chop_score": 90,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T10:00",
-          "wind_mph": 1.8,
-          "wind_dir_deg": 241,
-          "gust_mph": 22.6,
-          "effective_wind_mph": 0.9,
-          "chop_score": 95,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 7.4,
-          "wind_dir_deg": 200,
-          "gust_mph": 25.7,
-          "effective_wind_mph": 7.4,
-          "chop_score": 0,
+          "time": "2026-12-07T20:00",
+          "wind_mph": 3.7,
+          "wind_dir_deg": 190,
+          "gust_mph": 21.0,
+          "effective_wind_mph": 3.7,
+          "chop_score": 22,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 9.0,
-          "wind_dir_deg": 213,
-          "gust_mph": 26.4,
-          "effective_wind_mph": 4.7,
+          "time": "2026-12-07T21:00",
+          "wind_mph": 4.0,
+          "wind_dir_deg": 198,
+          "gust_mph": 23.3,
+          "effective_wind_mph": 4.0,
+          "chop_score": 14,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T22:00",
+          "wind_mph": 3.8,
+          "wind_dir_deg": 200,
+          "gust_mph": 26.6,
+          "effective_wind_mph": 3.8,
+          "chop_score": 5,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T23:00",
+          "wind_mph": 4.2,
+          "wind_dir_deg": 218,
+          "gust_mph": 29.1,
+          "effective_wind_mph": 2.2,
           "chop_score": 94,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T13:00",
+          "time": "2026-12-08T00:00",
           "wind_mph": 9.5,
-          "wind_dir_deg": 208,
-          "gust_mph": 27.1,
+          "wind_dir_deg": 206,
+          "gust_mph": 26.8,
           "effective_wind_mph": 4.9,
           "chop_score": 94,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 9.0,
-          "wind_dir_deg": 207,
-          "gust_mph": 27.1,
-          "effective_wind_mph": 4.7,
-          "chop_score": 94,
+          "time": "2026-12-08T01:00",
+          "wind_mph": 0.6,
+          "wind_dir_deg": 30,
+          "gust_mph": 25.7,
+          "effective_wind_mph": 0.6,
+          "chop_score": 87,
           "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T15:00",
-          "wind_mph": 8.1,
-          "wind_dir_deg": 193,
-          "gust_mph": 26.4,
-          "effective_wind_mph": 8.1,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
+          "time": "2026-12-08T02:00",
+          "wind_mph": 5.2,
+          "wind_dir_deg": 215,
+          "gust_mph": 34.7,
+          "effective_wind_mph": 2.7,
+          "chop_score": 93,
+          "chop_label": "Glass"
         },
         {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 6.9,
+          "time": "2026-12-08T03:00",
+          "wind_mph": 11.7,
           "wind_dir_deg": 200,
-          "gust_mph": 23.9,
-          "effective_wind_mph": 6.9,
-          "chop_score": 1,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T17:00",
-          "wind_mph": 6.2,
-          "wind_dir_deg": 202,
-          "gust_mph": 25.1,
-          "effective_wind_mph": 6.2,
+          "gust_mph": 34.4,
+          "effective_wind_mph": 11.7,
           "chop_score": 0,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 2.5,
-          "wind_dir_deg": 175,
-          "gust_mph": 24.2,
-          "effective_wind_mph": 2.5,
-          "chop_score": 17,
-          "chop_label": "Too Rough"
+          "time": "2026-12-08T04:00",
+          "wind_mph": 12.5,
+          "wind_dir_deg": 210,
+          "gust_mph": 36.2,
+          "effective_wind_mph": 6.5,
+          "chop_score": 92,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T05:00",
+          "wind_mph": 13.0,
+          "wind_dir_deg": 207,
+          "gust_mph": 35.6,
+          "effective_wind_mph": 6.8,
+          "chop_score": 92,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T06:00",
+          "wind_mph": 13.8,
+          "wind_dir_deg": 205,
+          "gust_mph": 35.6,
+          "effective_wind_mph": 7.2,
+          "chop_score": 92,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T07:00",
+          "wind_mph": 15.2,
+          "wind_dir_deg": 205,
+          "gust_mph": 36.0,
+          "effective_wind_mph": 7.9,
+          "chop_score": 92,
+          "chop_label": "Glass"
         }
       ]
     },
@@ -621,121 +621,121 @@
       "name": "NE Shore",
       "lat": 47.61899,
       "lon": -122.07136,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 3.5,
-      "wind_dir_deg": 125,
-      "gust_mph": 10.3,
-      "effective_wind_mph": 2.4,
-      "chop_score": 96,
+      "time": "2026-12-07T20:00",
+      "wind_mph": 5.0,
+      "wind_dir_deg": 152,
+      "gust_mph": 19.9,
+      "effective_wind_mph": 3.5,
+      "chop_score": 93,
       "chop_label": "Glass",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 3.5,
-          "wind_dir_deg": 125,
-          "gust_mph": 10.3,
-          "effective_wind_mph": 2.4,
-          "chop_score": 96,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T08:00",
-          "wind_mph": 3.9,
-          "wind_dir_deg": 106,
-          "gust_mph": 4.5,
-          "effective_wind_mph": 2.7,
-          "chop_score": 99,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 126,
-          "gust_mph": 12.8,
-          "effective_wind_mph": 2.0,
-          "chop_score": 96,
-          "chop_label": "Glass"
-        },
-        {
-          "time": "2026-12-07T10:00",
-          "wind_mph": 2.7,
-          "wind_dir_deg": 169,
-          "gust_mph": 19.7,
-          "effective_wind_mph": 2.7,
-          "chop_score": 30,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 5.3,
-          "wind_dir_deg": 187,
-          "gust_mph": 23.9,
-          "effective_wind_mph": 5.3,
-          "chop_score": 7,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 7.6,
-          "wind_dir_deg": 212,
-          "gust_mph": 25.5,
-          "effective_wind_mph": 7.6,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T13:00",
-          "wind_mph": 7.6,
-          "wind_dir_deg": 199,
-          "gust_mph": 26.4,
-          "effective_wind_mph": 7.6,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 7.5,
-          "wind_dir_deg": 201,
-          "gust_mph": 25.9,
-          "effective_wind_mph": 7.5,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T15:00",
-          "wind_mph": 6.2,
-          "wind_dir_deg": 184,
-          "gust_mph": 24.4,
-          "effective_wind_mph": 6.2,
-          "chop_score": 2,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 4.4,
-          "wind_dir_deg": 179,
-          "gust_mph": 21.3,
-          "effective_wind_mph": 4.4,
-          "chop_score": 18,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T17:00",
+          "time": "2026-12-07T20:00",
           "wind_mph": 5.0,
-          "wind_dir_deg": 177,
-          "gust_mph": 22.6,
-          "effective_wind_mph": 5.0,
-          "chop_score": 12,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 5.0,
-          "wind_dir_deg": 144,
-          "gust_mph": 21.0,
+          "wind_dir_deg": 152,
+          "gust_mph": 19.9,
           "effective_wind_mph": 3.5,
           "chop_score": 93,
           "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-07T21:00",
+          "wind_mph": 4.7,
+          "wind_dir_deg": 167,
+          "gust_mph": 20.4,
+          "effective_wind_mph": 4.7,
+          "chop_score": 20,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T22:00",
+          "wind_mph": 6.1,
+          "wind_dir_deg": 175,
+          "gust_mph": 24.8,
+          "effective_wind_mph": 6.1,
+          "chop_score": 1,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-07T23:00",
+          "wind_mph": 3.6,
+          "wind_dir_deg": 154,
+          "gust_mph": 27.5,
+          "effective_wind_mph": 2.5,
+          "chop_score": 91,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T00:00",
+          "wind_mph": 8.5,
+          "wind_dir_deg": 200,
+          "gust_mph": 25.1,
+          "effective_wind_mph": 8.5,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T01:00",
+          "wind_mph": 3.9,
+          "wind_dir_deg": 98,
+          "gust_mph": 20.1,
+          "effective_wind_mph": 2.7,
+          "chop_score": 95,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T02:00",
+          "wind_mph": 1.1,
+          "wind_dir_deg": 38,
+          "gust_mph": 28.2,
+          "effective_wind_mph": 0.8,
+          "chop_score": 94,
+          "chop_label": "Glass"
+        },
+        {
+          "time": "2026-12-08T03:00",
+          "wind_mph": 8.4,
+          "wind_dir_deg": 204,
+          "gust_mph": 34.2,
+          "effective_wind_mph": 8.4,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T04:00",
+          "wind_mph": 10.3,
+          "wind_dir_deg": 211,
+          "gust_mph": 36.0,
+          "effective_wind_mph": 10.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T05:00",
+          "wind_mph": 11.9,
+          "wind_dir_deg": 209,
+          "gust_mph": 34.7,
+          "effective_wind_mph": 11.9,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T06:00",
+          "wind_mph": 11.9,
+          "wind_dir_deg": 203,
+          "gust_mph": 34.7,
+          "effective_wind_mph": 11.9,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T07:00",
+          "wind_mph": 14.3,
+          "wind_dir_deg": 206,
+          "gust_mph": 36.9,
+          "effective_wind_mph": 14.3,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
         }
       ]
     },
@@ -744,120 +744,120 @@
       "name": "North End",
       "lat": 47.63642,
       "lon": -122.08343,
-      "time": "2026-12-07T07:00",
-      "wind_mph": 3.4,
-      "wind_dir_deg": 153,
-      "gust_mph": 10.1,
-      "effective_wind_mph": 3.4,
-      "chop_score": 56,
-      "chop_label": "Choppy",
+      "time": "2026-12-07T20:00",
+      "wind_mph": 4.5,
+      "wind_dir_deg": 162,
+      "gust_mph": 18.8,
+      "effective_wind_mph": 4.5,
+      "chop_score": 26,
+      "chop_label": "Too Rough",
       "hourly": [
         {
-          "time": "2026-12-07T07:00",
-          "wind_mph": 3.4,
-          "wind_dir_deg": 153,
-          "gust_mph": 10.1,
-          "effective_wind_mph": 3.4,
-          "chop_score": 56,
-          "chop_label": "Choppy"
-        },
-        {
-          "time": "2026-12-07T08:00",
-          "wind_mph": 3.5,
-          "wind_dir_deg": 120,
-          "gust_mph": 5.4,
-          "effective_wind_mph": 3.5,
-          "chop_score": 70,
-          "chop_label": "Rideable"
-        },
-        {
-          "time": "2026-12-07T09:00",
-          "wind_mph": 2.9,
-          "wind_dir_deg": 142,
-          "gust_mph": 12.1,
-          "effective_wind_mph": 2.9,
-          "chop_score": 52,
-          "chop_label": "Choppy"
-        },
-        {
-          "time": "2026-12-07T10:00",
-          "wind_mph": 2.8,
-          "wind_dir_deg": 183,
-          "gust_mph": 18.3,
-          "effective_wind_mph": 2.8,
-          "chop_score": 34,
+          "time": "2026-12-07T20:00",
+          "wind_mph": 4.5,
+          "wind_dir_deg": 162,
+          "gust_mph": 18.8,
+          "effective_wind_mph": 4.5,
+          "chop_score": 26,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T11:00",
-          "wind_mph": 4.9,
-          "wind_dir_deg": 195,
-          "gust_mph": 22.8,
-          "effective_wind_mph": 4.9,
-          "chop_score": 12,
+          "time": "2026-12-07T21:00",
+          "wind_mph": 4.8,
+          "wind_dir_deg": 175,
+          "gust_mph": 20.6,
+          "effective_wind_mph": 4.8,
+          "chop_score": 19,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T12:00",
-          "wind_mph": 7.8,
-          "wind_dir_deg": 211,
-          "gust_mph": 25.1,
-          "effective_wind_mph": 7.8,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T13:00",
-          "wind_mph": 8.5,
-          "wind_dir_deg": 200,
-          "gust_mph": 26.2,
-          "effective_wind_mph": 8.5,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T14:00",
-          "wind_mph": 8.1,
-          "wind_dir_deg": 204,
-          "gust_mph": 26.4,
-          "effective_wind_mph": 8.1,
-          "chop_score": 0,
-          "chop_label": "Too Rough"
-        },
-        {
-          "time": "2026-12-07T15:00",
+          "time": "2026-12-07T22:00",
           "wind_mph": 6.1,
-          "wind_dir_deg": 182,
-          "gust_mph": 23.7,
+          "wind_dir_deg": 188,
+          "gust_mph": 23.9,
           "effective_wind_mph": 6.1,
           "chop_score": 4,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T16:00",
-          "wind_mph": 5.3,
-          "wind_dir_deg": 187,
-          "gust_mph": 20.4,
-          "effective_wind_mph": 5.3,
-          "chop_score": 18,
+          "time": "2026-12-07T23:00",
+          "wind_mph": 5.0,
+          "wind_dir_deg": 177,
+          "gust_mph": 27.3,
+          "effective_wind_mph": 5.0,
+          "chop_score": 0,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T17:00",
-          "wind_mph": 5.8,
-          "wind_dir_deg": 187,
-          "gust_mph": 22.6,
-          "effective_wind_mph": 5.8,
-          "chop_score": 9,
+          "time": "2026-12-08T00:00",
+          "wind_mph": 10.8,
+          "wind_dir_deg": 203,
+          "gust_mph": 27.5,
+          "effective_wind_mph": 10.8,
+          "chop_score": 0,
           "chop_label": "Too Rough"
         },
         {
-          "time": "2026-12-07T18:00",
-          "wind_mph": 4.9,
+          "time": "2026-12-08T01:00",
+          "wind_mph": 3.4,
           "wind_dir_deg": 165,
-          "gust_mph": 20.4,
-          "effective_wind_mph": 4.9,
-          "chop_score": 19,
+          "gust_mph": 20.1,
+          "effective_wind_mph": 3.4,
+          "chop_score": 26,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T02:00",
+          "wind_mph": 4.0,
+          "wind_dir_deg": 217,
+          "gust_mph": 32.9,
+          "effective_wind_mph": 4.0,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T03:00",
+          "wind_mph": 8.0,
+          "wind_dir_deg": 203,
+          "gust_mph": 32.9,
+          "effective_wind_mph": 8.0,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T04:00",
+          "wind_mph": 10.0,
+          "wind_dir_deg": 212,
+          "gust_mph": 34.0,
+          "effective_wind_mph": 10.0,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T05:00",
+          "wind_mph": 10.9,
+          "wind_dir_deg": 209,
+          "gust_mph": 33.3,
+          "effective_wind_mph": 10.9,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T06:00",
+          "wind_mph": 10.6,
+          "wind_dir_deg": 207,
+          "gust_mph": 33.3,
+          "effective_wind_mph": 10.6,
+          "chop_score": 0,
+          "chop_label": "Too Rough"
+        },
+        {
+          "time": "2026-12-08T07:00",
+          "wind_mph": 13.6,
+          "wind_dir_deg": 207,
+          "gust_mph": 36.2,
+          "effective_wind_mph": 13.6,
+          "chop_score": 0,
           "chop_label": "Too Rough"
         }
       ]
@@ -866,7 +866,7 @@
   "recommendation": {
     "zone_id": "south_end",
     "zone_name": "South End",
-    "chop_score": 97,
+    "chop_score": 95,
     "chop_label": "Glass"
   }
 }
